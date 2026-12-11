@@ -9,6 +9,7 @@ I've spent 25 years leading engineering teams and building platforms, usually at
 
 ## Where I've Been
 
+**[Provi](https://www.provi.com)** · Director of Engineering leading AI Enablement, Infrastructure, and Information Security<br/>
 **[Backchain](https://backchain.ai)** · Building modern automation systems for growth-stage companies and providing fractional engineering leadership on retainer<br/>
 **[RBCx](https://www.rbcx.com) / Houseful** · Led platform through a ~$200M acquisition; built the platform engineering org and led extensive platform (AWS, EKS) security and regulatory compliance work<br/>
 **[OJO Labs](https://www.ojo.com)** · Orchestrated a major platform overhaul, designed the containerized platform supporting hypergrowth, 99.99%+ reliability and 60% lower hosting cost, integrated three engineering teams through acquisitions<br/>
@@ -19,7 +20,7 @@ I've spent 25 years leading engineering teams and building platforms, usually at
 
 ## Current Work
 
-Through [Backchain](https://backchain.ai), I help growth-stage companies find where AI and automation pay off and help them build it safely.
+I'm Director of Engineering at [Provi](https://www.provi.com), where I lead AI Enablement, Infrastructure, and Information Security. Through [Backchain](https://backchain.ai), my side practice, I help growth-stage companies find where AI and automation pay off and help them build it safely.
 
 **Current Projects:**
 
