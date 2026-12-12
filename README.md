@@ -5,11 +5,12 @@
 
 Thanks for visiting!
 
-I've spent 25 years leading engineering teams and building platforms, usually at the point where a company has outgrown its infrastructure and needs to migrate, rebuild, or harden it under existing production load. My focus now is agentic engineering: applying modern techniques and controls to automate workflows that were previously difficult to automate and extending the capacity of engineering teams.
+25 years of engineering leadership with results in company-wide AI adoption, platform infrastructure at scale, and growing engineering organizations through 3 IPOs and 8 acquisitions. Most recently consolidated a company's AI tooling onto one governed platform and took adoption company-wide, beyond engineering.
 
 ## Where I've Been
 
-**[Backchain](https://backchain.ai)** · Building modern automation systems for growth-stage companies and providing fractional engineering leadership on retainer<br/>
+**[Provi](https://www.provi.com)** · Director of Engineering, AI Enablement, with Infrastructure and Information Security in scope<br/>
+**[Backchain](https://backchain.ai)** · Advised on AI adoption through an AI-readiness assessment, prototypes, and a data-normalization pipeline producing compliance-audited deliverables; developed an LLM evaluation framework; designed multi-agent development systems with human checkpoints and automated quality gates<br/>
 **[RBCx](https://www.rbcx.com) / Houseful** · Led platform through a ~$200M acquisition; built the platform engineering org and led extensive platform (AWS, EKS) security and regulatory compliance work<br/>
 **[OJO Labs](https://www.ojo.com)** · Orchestrated a major platform overhaul, designed the containerized platform supporting hypergrowth, 99.99%+ reliability and 60% lower hosting cost, integrated three engineering teams through acquisitions<br/>
 **[Amazon](https://aws.amazon.com/)** · Built orchestration platforms managing 150+ Kubernetes clusters across three continents, and authored AWS service operators and controllers. Pre-launch EKS contributor<br/>
@@ -19,7 +20,7 @@ I've spent 25 years leading engineering teams and building platforms, usually at
 
 ## Current Work
 
-Through [Backchain](https://backchain.ai), I help growth-stage companies find where AI and automation pay off and help them build it safely.
+Director of Engineering, AI Enablement at [Provi](https://www.provi.com). Founder of [Backchain](https://backchain.ai), a side practice in AI and automation consulting.
 
 **Current Projects:**
 
