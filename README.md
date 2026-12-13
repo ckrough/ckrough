@@ -20,7 +20,7 @@ Thanks for visiting!
 
 ## Current Work
 
-Director of Engineering, AI Enablement at [Provi](https://www.provi.com). Founder of [Backchain](https://backchain.ai), a side practice in AI and automation consulting.
+Director of Engineering, AI Enablement at [Provi](https://www.provi.com). Founder of [Backchain](https://backchain.ai), an AI and automation consultancy.
 
 **Current Projects:**
 
