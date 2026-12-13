@@ -9,7 +9,7 @@ Thanks for visiting!
 
 ## Where I've Been
 
-**[Provi](https://www.provi.com)** · Director of Engineering, AI Enablement, with Infrastructure and Information Security in scope<br/>
+**[Provi](https://www.provi.com)** · Director of Engineering; AI Enablement, Infrastructure, and Information Security<br/>
 **[Backchain](https://backchain.ai)** · Advised on AI adoption through an AI-readiness assessment, prototypes, and a data-normalization pipeline producing compliance-audited deliverables; developed an LLM evaluation framework; designed multi-agent development systems with human checkpoints and automated quality gates<br/>
 **[RBCx](https://www.rbcx.com) / Houseful** · Led platform through a ~$200M acquisition; built the platform engineering org and led extensive platform (AWS, EKS) security and regulatory compliance work<br/>
 **[OJO Labs](https://www.ojo.com)** · Orchestrated a major platform overhaul, designed the containerized platform supporting hypergrowth, 99.99%+ reliability and 60% lower hosting cost, integrated three engineering teams through acquisitions<br/>
