@@ -10,7 +10,7 @@ Thanks for visiting!
 ## Where I've Been
 
 **[Provi](https://www.provi.com)** · Director of Engineering; AI Enablement, Infrastructure, and Information Security<br/>
-**[Backchain](https://backchain.ai)** · AI and automation consulting for small and mid-sized companies<br/>
+**[Backchain](https://backchain.ai)** · AI platform engineering for teams running agents in production<br/>
 **[RBCx](https://www.rbcx.com) / Houseful** · Led platform through a ~$200M acquisition; built the platform engineering org and led extensive platform (AWS, EKS) security and regulatory compliance work<br/>
 **[OJO Labs](https://www.ojo.com)** · Orchestrated a major platform overhaul, designed the containerized platform supporting hypergrowth, 99.99%+ reliability and 60% lower hosting cost, integrated three engineering teams through acquisitions<br/>
 **[Amazon](https://aws.amazon.com/)** · Built orchestration platforms managing 150+ Kubernetes clusters across three continents, and authored AWS service operators and controllers. Pre-launch EKS contributor<br/>
@@ -20,7 +20,7 @@ Thanks for visiting!
 
 ## Current Work
 
-Director of Engineering, AI Enablement at [Provi](https://www.provi.com). Founder of [Backchain](https://backchain.ai), an AI and automation consultancy.
+Director of Engineering, AI Enablement at [Provi](https://www.provi.com). Founder of [Backchain](https://backchain.ai), an AI platform engineering practice for teams running agents in production.
 
 **Current Projects:**
 
