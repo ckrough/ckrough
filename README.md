@@ -5,7 +5,7 @@
 
 Thanks for visiting!
 
-25 years of engineering leadership with results in company-wide AI adoption, platform infrastructure at scale, and growing engineering organizations through 3 IPOs and 8 acquisitions. Most recently consolidated a company's AI tooling onto one governed platform and took adoption company-wide, beyond engineering.
+25 years building and leading engineering, with results in company-wide AI adoption, platform infrastructure at scale, and growing engineering organizations through 3 IPOs and 8 acquisitions. Most recently consolidated a company's AI tooling onto one governed platform and took adoption company-wide, beyond engineering.
 
 ## Where I've Been
 
