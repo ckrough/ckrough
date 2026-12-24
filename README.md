@@ -28,6 +28,7 @@ Director of Engineering, AI Enablement at [Provi](https://www.provi.com). Founde
 - **[backchain-plugins](https://github.com/backchainai/backchain-plugins)** — Claude Code plugin marketplace.
     - **advisors** — Team of Rivals panel (Visionary, Skeptic, Operator, Ethicist) that argues from focused perspectives and disagrees on purpose. An orchestrator synthesizes their outputs into agreement, disagreement, and a risk-adjusted recommendation.
     - **diogenes** — Senior-reviewer audit for AI-slop in writing. Runs in a clean forked context and returns a verdict, an attributable findings table tied to specific passages, and a from-scratch human rewrite.
+    - **scriptorium** — Documentation skill that gives each document one job: teaching, getting a task done, looking something up, or explaining why. Drafts or restructures the page to fit, proposes a split when one page does two jobs, and checks the markdown.
 - **[drover](https://github.com/ckrough/drover)** — CLI document classifier that reads a document, generates structured metadata, and proposes a NARA-compliant filename and path. Swappable backends (Ollama, OpenAI, Anthropic, OpenRouter) with a local-first default.
 - **[retriever](https://github.com/backchainai/evermore)** — Hybrid semantic + lexical search over policy and operations docs, generation grounded with source citations.
 
